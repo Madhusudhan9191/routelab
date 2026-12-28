@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>RouteLab · Support drafts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5fa;color:#162644;font:16px/1.55 system-ui}header{background:#152440;color:white;padding:18px 6%;display:flex;align-items:center;gap:18px}b{font-size:21px;letter-spacing:-1px}a{color:white;margin-left:auto}main{width:min(850px,93%);margin:5vh auto}h1{letter-spacing:-1.5px;line-height:1.15;margin-bottom:10px}p,small{color:#51627e}section{padding:22px;background:white;border:1px solid #dae0ec;border-radius:20px}#log{min-height:160px;max-height:45vh;overflow:auto}article{background:#eff3fb;width:fit-content;max-width:90%;padding:14px 17px;border-radius:15px;margin:8px 0;overflow-wrap:anywhere}article.user{margin-left:auto;background:#5142bd;color:white}article.review{background:#fff3df}small{display:block;font-size:13px;margin-top:6px}button,input{font:inherit;border:1px solid #d7dced;border-radius:10px;padding:10px;background:white;color:inherit}button{cursor:pointer}button:hover{background:#eeedff}button:disabled{opacity:.5}form,nav{display:flex;gap:8px;flex-wrap:wrap}nav{margin:16px 0}nav button{font-size:13px}input{flex:1;min-width:130px}form button{background:#4c3bbe;color:white;padding:12px 20px}form button:hover{background:#3729a0}footer{display:flex;justify-content:space-between;gap:10px;margin-top:15px}footer button{font-size:13px} @media(max-width:480px){header span{display:none}section{padding:12px}main{margin:22px auto}}
+</style>
+<header><b>↗ RouteLab</b><span>Qwen2.5 · Local CPU</span><a href="/docs">API docs ↗</a></header>
+<main><h1>Customer support drafts</h1><p>Try a fictional store request. Each message is evaluated independently. Leave out personal details.</p>
+<section><div id="log" aria-live="polite"><article>What would you like help with? Choose an example or type your own request.</article></div>
+<nav></nav><form><input maxlength="240" required placeholder="How do I download my invoice?" aria-label="Request"><button>Draft reply →</button></form>
+<footer><small>Drafts only · No orders, refunds or support tickets are created.</small><button id="clear">Clear chat</button></footer></section></main>
+<script>
+const $=s=>document.querySelector(s),log=$('#log'),field=$('input')
+for(const [label,t] of Object.entries({'Invoice':'How do I get a copy of my invoice?','Track order':'Where is my order?','Cancel order':'I need to cancel my order','Request refund':'How can I request a refund?','Refund status':'Where is my refund?','Password':'I forgot my password'})){
+const b=document.createElement('button');b.textContent=label;b.onclick=()=>{field.value=t;field.focus()};$('nav').append(b)}
+function add(t,c){const a=document.createElement('article');a.className=c;a.textContent=t;log.append(a);log.scrollTop=log.scrollHeight;return a}
+$('#clear').onclick=()=>{log.replaceChildren();field.value=''}
+$('form').onsubmit=async e=>{
+ e.preventDefault();const text=field.value.trim();if(!text)return
+ add(text,'user');field.value='';const a=add('Checking the policy… First use loads the model.','')
+ const lock=v=>document.querySelectorAll('button,input').forEach(b=>b.disabled=v);lock(true)
+ try{const r=await fetch('/draft',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});if(!r.ok)throw Error()
+ const d=await r.json();a.textContent=d.reply;a.className=d.status;const m=document.createElement('small');m.textContent=d.intent?d.intent.replaceAll('_',' ')+' · policy matched · '+d.ms+' ms':'Manual review recommended';a.append(m)}
+ catch{a.textContent='Model unavailable. Check the server terminal and model setup.'}
+ finally{lock(false);field.focus();log.scrollTop=log.scrollHeight}}
+</script></html>

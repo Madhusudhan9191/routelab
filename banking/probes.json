@@ -1,0 +1,101 @@
+[
+  {
+    "text": "My washing machine is making a strange noise",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.1470431685447693,
+    "similarity": 0.6666358709335327,
+    "latency_ms": 1726.14
+  },
+  {
+    "text": "How do I bake bread?",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.17380927503108978,
+    "similarity": 0.6586785316467285,
+    "latency_ms": 27.72
+  },
+  {
+    "text": "Book a taxi to the airport",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.18908438086509705,
+    "similarity": 0.7558164000511169,
+    "latency_ms": 18.53
+  },
+  {
+    "text": "My dog needs a haircut",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.19304606318473816,
+    "similarity": 0.6369525790214539,
+    "latency_ms": 17.88
+  },
+  {
+    "text": "Please fix the bathroom tap",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.1314297616481781,
+    "similarity": 0.7203888893127441,
+    "latency_ms": 58.65
+  },
+  {
+    "text": "Can you recommend a movie?",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.25759389996528625,
+    "similarity": 0.4612908959388733,
+    "latency_ms": 28.08
+  },
+  {
+    "text": "My package has not arrived",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.7624320387840271,
+    "similarity": 0.7501195669174194,
+    "latency_ms": 36.19
+  },
+  {
+    "text": "My phone screen is cracked",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.7094695568084717,
+    "similarity": 0.7573087215423584,
+    "latency_ms": 26.79
+  },
+  {
+    "text": "What is the weather tomorrow?",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.2309846132993698,
+    "similarity": 0.6721495389938354,
+    "latency_ms": 34.55
+  },
+  {
+    "text": "Where is my pizza?",
+    "intent": null,
+    "status": "possible_out_of_domain",
+    "action": "human_review",
+    "score": 0.09679516404867172,
+    "similarity": 0.7855465412139893,
+    "latency_ms": 45.08
+  },
+  {
+    "text": "The ATM kept my card",
+    "intent": "card_swallowed",
+    "status": "accepted",
+    "action": "route",
+    "score": 0.9811456799507141,
+    "similarity": 0.8676087856292725,
+    "latency_ms": 16.12
+  }
+]

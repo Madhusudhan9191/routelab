@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 0,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 20904.67
+  },
+  {
+    "id": 1,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 1485.75
+  },
+  {
+    "id": 2,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.22
+  },
+  {
+    "id": 3,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1105.03
+  },
+  {
+    "id": 4,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 5,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1228.8
+  },
+  {
+    "id": 6,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1243.46
+  },
+  {
+    "id": 7,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 977.68
+  },
+  {
+    "id": 8,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1111.87
+  },
+  {
+    "id": 9,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1222.94
+  },
+  {
+    "id": 10,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 999.88
+  },
+  {
+    "id": 11,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 12,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1008.19
+  },
+  {
+    "id": 13,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1014.97
+  },
+  {
+    "id": 14,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 15,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": "recover_password",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1003.37
+  },
+  {
+    "id": 16,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.11
+  },
+  {
+    "id": 17,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.02
+  },
+  {
+    "id": 18,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1171.32
+  },
+  {
+    "id": 19,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1629.01
+  },
+  {
+    "id": 20,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.13
+  },
+  {
+    "id": 21,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1375.77
+  },
+  {
+    "id": 22,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1149.19
+  },
+  {
+    "id": 23,
+    "expected": "cancel_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.1
+  },
+  {
+    "id": 24,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1145.6
+  },
+  {
+    "id": 25,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.09
+  },
+  {
+    "id": 26,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1067.89
+  },
+  {
+    "id": 27,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1382.22
+  },
+  {
+    "id": 28,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.1
+  },
+  {
+    "id": 29,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1094.49
+  },
+  {
+    "id": 30,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 894.71
+  },
+  {
+    "id": 31,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 32,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 33,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1028.36
+  },
+  {
+    "id": 34,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1124.29
+  },
+  {
+    "id": 35,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1240.49
+  },
+  {
+    "id": 36,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1221.61
+  },
+  {
+    "id": 37,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.07
+  },
+  {
+    "id": 38,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 39,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 923.64
+  },
+  {
+    "id": 40,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 967.39
+  },
+  {
+    "id": 41,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 943.23
+  },
+  {
+    "id": 42,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 931.57
+  },
+  {
+    "id": 43,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 889.25
+  },
+  {
+    "id": 44,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 917.79
+  },
+  {
+    "id": 45,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1069.24
+  },
+  {
+    "id": 46,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 933.19
+  },
+  {
+    "id": 47,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 48,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 882.36
+  },
+  {
+    "id": 49,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 50,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.09
+  },
+  {
+    "id": 51,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1352.08
+  },
+  {
+    "id": 52,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1336.71
+  },
+  {
+    "id": 53,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1199.42
+  },
+  {
+    "id": 54,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1132.68
+  },
+  {
+    "id": 55,
+    "expected": "get_refund",
+    "legacy": "get_refund",
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1009.8
+  },
+  {
+    "id": 56,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1223.43
+  },
+  {
+    "id": 57,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.07
+  },
+  {
+    "id": 58,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1385.19
+  },
+  {
+    "id": 59,
+    "expected": "recover_password",
+    "legacy": "recover_password",
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 1295.72
+  },
+  {
+    "id": 60,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1325.1
+  },
+  {
+    "id": 61,
+    "expected": "cancel_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 62,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1251.21
+  },
+  {
+    "id": 63,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1042.32
+  },
+  {
+    "id": 64,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1299.64
+  },
+  {
+    "id": 65,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.12
+  },
+  {
+    "id": 66,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 67,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.09
+  },
+  {
+    "id": 68,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 69,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1009.98
+  },
+  {
+    "id": 70,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.14
+  },
+  {
+    "id": 71,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 922.13
+  },
+  {
+    "id": 72,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 1052.42
+  },
+  {
+    "id": 73,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 74,
+    "expected": "cancel_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 75,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 950.64
+  },
+  {
+    "id": 76,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 77,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 78,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 79,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 985.86
+  },
+  {
+    "id": 80,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 990.88
+  },
+  {
+    "id": 81,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1040.47
+  },
+  {
+    "id": 82,
+    "expected": "recover_password",
+    "legacy": "recover_password",
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 841.31
+  },
+  {
+    "id": 83,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.07
+  },
+  {
+    "id": 84,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 952.0
+  },
+  {
+    "id": 85,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": false,
+    "elapsed_ms": 1146.89
+  },
+  {
+    "id": 86,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 917.44
+  },
+  {
+    "id": 87,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1347.07
+  },
+  {
+    "id": 88,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1494.46
+  },
+  {
+    "id": 89,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1343.59
+  },
+  {
+    "id": 90,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 945.19
+  },
+  {
+    "id": 91,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 963.13
+  },
+  {
+    "id": 92,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1166.06
+  },
+  {
+    "id": 93,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 94,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1469.82
+  },
+  {
+    "id": 95,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1509.17
+  },
+  {
+    "id": 96,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.07
+  },
+  {
+    "id": 97,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 866.15
+  },
+  {
+    "id": 98,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 934.88
+  },
+  {
+    "id": 99,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 950.32
+  },
+  {
+    "id": 100,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.12
+  },
+  {
+    "id": 101,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 894.44
+  },
+  {
+    "id": 102,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1041.97
+  },
+  {
+    "id": 103,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1050.82
+  },
+  {
+    "id": 104,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 105,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 106,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.02
+  },
+  {
+    "id": 107,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 108,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 968.22
+  },
+  {
+    "id": 109,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 957.37
+  },
+  {
+    "id": 110,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 971.77
+  },
+  {
+    "id": 111,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 920.34
+  },
+  {
+    "id": 112,
+    "expected": "cancel_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.12
+  },
+  {
+    "id": 113,
+    "expected": "get_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 949.09
+  },
+  {
+    "id": 114,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 115,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 903.88
+  },
+  {
+    "id": 116,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 919.82
+  },
+  {
+    "id": 117,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 918.52
+  },
+  {
+    "id": 118,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 967.66
+  },
+  {
+    "id": 119,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 1099.68
+  },
+  {
+    "id": 120,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 927.15
+  },
+  {
+    "id": 121,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1215.63
+  },
+  {
+    "id": 122,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 123,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 995.75
+  },
+  {
+    "id": 124,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 125,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1080.16
+  },
+  {
+    "id": 126,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 1040.62
+  },
+  {
+    "id": 127,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.08
+  },
+  {
+    "id": 128,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 938.92
+  },
+  {
+    "id": 129,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1163.9
+  },
+  {
+    "id": 130,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.07
+  },
+  {
+    "id": 131,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1534.78
+  },
+  {
+    "id": 132,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.12
+  },
+  {
+    "id": 133,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.11
+  },
+  {
+    "id": 134,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 1112.83
+  },
+  {
+    "id": 135,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 961.81
+  },
+  {
+    "id": 136,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 901.92
+  },
+  {
+    "id": 137,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 924.77
+  },
+  {
+    "id": 138,
+    "expected": "get_refund",
+    "legacy": "get_refund",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 139,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 976.7
+  },
+  {
+    "id": 140,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 848.59
+  },
+  {
+    "id": 141,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 142,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1036.25
+  },
+  {
+    "id": 143,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 946.15
+  },
+  {
+    "id": 144,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1024.96
+  },
+  {
+    "id": 145,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1033.42
+  },
+  {
+    "id": 146,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 971.2
+  },
+  {
+    "id": 147,
+    "expected": "recover_password",
+    "legacy": "recover_password",
+    "candidate": "recover_password",
+    "status": "validated",
+    "intent": "recover_password",
+    "correct": true,
+    "elapsed_ms": 986.41
+  },
+  {
+    "id": 148,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 1090.11
+  },
+  {
+    "id": 149,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.19
+  },
+  {
+    "id": 150,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 979.58
+  },
+  {
+    "id": 151,
+    "expected": "track_refund",
+    "legacy": "track_refund",
+    "candidate": "track_refund",
+    "status": "validated",
+    "intent": "track_refund",
+    "correct": true,
+    "elapsed_ms": 976.67
+  },
+  {
+    "id": 152,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.09
+  },
+  {
+    "id": 153,
+    "expected": "track_order",
+    "legacy": null,
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 918.05
+  },
+  {
+    "id": 154,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1077.06
+  },
+  {
+    "id": 155,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 927.16
+  },
+  {
+    "id": 156,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 157,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 158,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 159,
+    "expected": "cancel_order",
+    "legacy": "cancel_order",
+    "candidate": "cancel_order",
+    "status": "validated",
+    "intent": "cancel_order",
+    "correct": true,
+    "elapsed_ms": 943.04
+  },
+  {
+    "id": 160,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": "track_refund",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 987.32
+  },
+  {
+    "id": 161,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": "get_invoice",
+    "status": "validated",
+    "intent": "get_invoice",
+    "correct": true,
+    "elapsed_ms": 979.67
+  },
+  {
+    "id": 162,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 163,
+    "expected": "get_refund",
+    "legacy": "get_refund",
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1069.54
+  },
+  {
+    "id": 164,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.16
+  },
+  {
+    "id": 165,
+    "expected": "get_refund",
+    "legacy": "get_refund",
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 166,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1159.95
+  },
+  {
+    "id": 167,
+    "expected": "get_invoice",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 168,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.09
+  },
+  {
+    "id": 169,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": "recover_password",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 982.82
+  },
+  {
+    "id": 170,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.12
+  },
+  {
+    "id": 171,
+    "expected": "get_invoice",
+    "legacy": "get_invoice",
+    "candidate": "get_invoice",
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 1139.51
+  },
+  {
+    "id": 172,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 911.68
+  },
+  {
+    "id": 173,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.06
+  },
+  {
+    "id": 174,
+    "expected": "recover_password",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.04
+  },
+  {
+    "id": 175,
+    "expected": "get_refund",
+    "legacy": "get_refund",
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 1126.4
+  },
+  {
+    "id": 176,
+    "expected": "track_order",
+    "legacy": "track_order",
+    "candidate": "track_order",
+    "status": "validated",
+    "intent": "track_order",
+    "correct": true,
+    "elapsed_ms": 1089.75
+  },
+  {
+    "id": 177,
+    "expected": "track_refund",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.03
+  },
+  {
+    "id": 178,
+    "expected": "cancel_order",
+    "legacy": null,
+    "candidate": null,
+    "status": "review",
+    "intent": null,
+    "correct": false,
+    "elapsed_ms": 0.05
+  },
+  {
+    "id": 179,
+    "expected": "get_refund",
+    "legacy": null,
+    "candidate": "get_refund",
+    "status": "validated",
+    "intent": "get_refund",
+    "correct": true,
+    "elapsed_ms": 932.0
+  }
+]

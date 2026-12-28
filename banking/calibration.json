@@ -1,0 +1,14 @@
+{
+  "temperature": 1.63,
+  "threshold": 0.804466187953949,
+  "min_score": 0.75,
+  "n": 2310,
+  "ece_before": 0.04497022470096489,
+  "ece_after": 0.01559716606294954,
+  "nll_before": 0.41548952460289,
+  "nll_after": 0.35463133454322815,
+  "accepted": 1898,
+  "domain_flags": 103,
+  "correct": 2094,
+  "accepted_correct": 1831
+}

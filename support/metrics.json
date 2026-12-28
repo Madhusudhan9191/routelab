@@ -1,0 +1,18 @@
+{
+  "test_n": 180,
+  "gpu": "Tesla T4",
+  "backbone_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "base_counts": {
+    "valid_json_schema": 30,
+    "intent_correct": 0,
+    "policy_exact": 0
+  },
+  "train_seconds": 283.7501031229999,
+  "peak_allocated_MiB": 2734.64697265625,
+  "validation_mean_batch_loss": 0.0018935060369484643,
+  "adapted_counts": {
+    "valid_json_schema": 180,
+    "intent_correct": 178,
+    "policy_exact": 178
+  }
+}

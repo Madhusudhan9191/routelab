@@ -1,0 +1,5 @@
+chunk*.pt
+__pycache__
+.git
+.env*
+*.csv

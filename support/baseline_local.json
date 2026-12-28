@@ -1,0 +1,62 @@
+[
+  {
+    "text": "How do I get a copy of my invoice?",
+    "seconds": 12.341360099999292,
+    "result": {
+      "status": "validated",
+      "intent": "get_invoice",
+      "reply": "Open Billing and choose Download invoice for the order.",
+      "ms": 12231
+    }
+  },
+  {
+    "text": "Where is my refund?",
+    "seconds": 5.703261500000735,
+    "result": {
+      "status": "validated",
+      "intent": "track_refund",
+      "reply": "Open Returns and choose Refund status to check your existing request.",
+      "ms": 5692
+    }
+  },
+  {
+    "text": "Where is my order?",
+    "seconds": 6.740420799998901,
+    "result": {
+      "status": "validated",
+      "intent": "track_order",
+      "reply": "Open Orders and choose Track shipment to check the latest delivery update.",
+      "ms": 6727
+    }
+  },
+  {
+    "text": "I forgot my password",
+    "seconds": 6.269696200000908,
+    "result": {
+      "status": "validated",
+      "intent": "recover_password",
+      "reply": "Use Forgot password on the sign-in page. Never share a verification code.",
+      "ms": 6260
+    }
+  },
+  {
+    "text": "How can I request a refund?",
+    "seconds": 5.61957269999948,
+    "result": {
+      "status": "validated",
+      "intent": "get_refund",
+      "reply": "Open Orders and choose Request refund. The request needs review.",
+      "ms": 5613
+    }
+  },
+  {
+    "text": "I need to cancel my order",
+    "seconds": 5.331400500001109,
+    "result": {
+      "status": "validated",
+      "intent": "cancel_order",
+      "reply": "Open Orders and choose Request cancellation. Cancellation is not guaranteed.",
+      "ms": 5305
+    }
+  }
+]

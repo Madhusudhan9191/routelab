@@ -1,0 +1,13 @@
+{
+  "train": 9997,
+  "probe": {
+    "correct": 2748,
+    "total": 3080,
+    "macro_f1": 0.8919387459754944
+  },
+  "attention": {
+    "correct": 2787,
+    "total": 3080,
+    "macro_f1": 0.9047088623046875
+  }
+}

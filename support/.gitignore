@@ -1,0 +1,6 @@
+model.safetensors
+download.part
+source.csv
+__pycache__/
+.env*
+.venv/

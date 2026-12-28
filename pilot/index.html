@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RouteLab · Model comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192743;background:#f5f7fc;font:15px/1.5 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dde3ef}nav,main{width:min(1120px,92%);margin:auto}nav,.row,footer,.chips{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav{height:70px}b{letter-spacing:-1px;font-size:22px}i{display:inline-block;background:#5346df;color:white;border-radius:10px;padding:3px 10px;font:700 23px system-ui}a{margin-left:auto;color:#5143c8;text-decoration:none}main{padding:35px 0}h1{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-1.8px;margin:0 0 12px}h2{font-size:18px;letter-spacing:-.4px;margin:0}p,small,footer{color:#566882}section,article{background:white;border:1px solid #dfe5ef;border-radius:17px;padding:22px;box-shadow:0 4px 12px #172f5705}textarea{display:block;width:100%;border:0;resize:vertical;min-height:65px;margin:10px 0;font:18px/1.45 system-ui;color:#192743}button{font:inherit;cursor:pointer;color:#455678;background:#f3f5fa;border:none;border-radius:9px;padding:7px 12px}button:hover{filter:brightness(.96)}button:disabled{opacity:.6}button[type=submit]{margin-left:auto;background:#5041cd;color:white;padding:12px 21px;font-weight:600}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:14px 0}article{border-top:4px solid var(--ink)}.row{justify-content:space-between;margin:10px 0;font-size:14px;font-variant-numeric:tabular-nums}.track{background:#edf0f6;border-radius:6px;height:7px;overflow:hidden}.track div{height:100%;background:var(--ink);border-radius:6px}strong{font-size:27px;letter-spacing:-1px}footer{border-top:1px solid #e5e9f0;padding-top:13px;margin-top:20px;font-size:13px;justify-content:space-between}.winner{color:var(--ink);font-weight:700}#status{min-height:22px;margin:20px 0 6px}label{font-weight:600}.note{font-size:13px}.chips{gap:6px;font-size:13px}button[type=submit]{font-size:15px} @media(max-width:790px){#grid{grid-template-columns:1fr}button[type=submit]{width:100%;margin-top:10px}section,article{padding:17px}nav small{display:none}}
+</style>
+<header><nav><i>↗</i><b>RouteLab</b><small>FLAN-T5 Base · CPU</small><a href="/docs">API docs ↗</a></nav></header>
+<main><h1>Compare ticket routing</h1><p>See how the same support request is classified by three output heads.</p>
+<section><form><div class="row"><label for="ticket">Customer request</label><small id="count"></small></div>
+<textarea id="ticket" maxlength="300" required>I paid for my order twice but haven't received a refund.</textarea>
+<div class="chips"><span>Examples</span><button type="button">Shipping</button><button type="button">Returns</button><button type="button">Billing</button><button type="button">Account</button><button type="submit">Compare models →</button></div></form></section>
+<div id="status" role="status">Loading benchmark…</div><div id="grid"></div>
+<p class="note">Test accuracy and macro F1 use 32 synthetic requests. Scores are relative to the four available labels and are uncalibrated. Head timing averages 200 warm projections including softmax. It excludes shared inference, weight preparation and model loading. INT8 weights are restored to floats before scoring.</p></main>
+<script>
+const $=s=>document.querySelector(s),field=$('#ticket'),statusLine=$('#status'),submit=$('button[type=submit]')
+const names={base:'Frozen base',rank2:'Rank-2 adapter',int8_head:'INT8 head'},colors=['#485e80','#5943cd','#097b74'],examples=['My parcel is nine days late.','Can I exchange these shoes for a larger pair?',field.value,'How do I recover my login?']
+let metrics
+const cap=s=>s[0].toUpperCase()+s.slice(1)
+function draw(data){
+ $('#grid').innerHTML=Object.entries(names).map(([key,name],i)=>{
+ const m=metrics[key],r=data?.results[key]
+ return '<article style="--ink:'+colors[i]+'"><h2>'+name+'</h2>'+(r?'<div class="row"><strong>'+cap(r.category)+'</strong><small>'+r.head_us.toFixed(1)+' µs / head</small></div>'+Object.entries(r.scores).map(([label,v])=>'<div class="row '+(label===r.category?'winner':'')+'"><span>'+cap(label)+'</span><span>'+(v*100).toFixed(1)+'%</span></div><div class="track"><div style="width:'+v*100+'%"></div></div>').join(''):'<p><strong>'+(100*m.correct/m.total).toFixed(1)+'%</strong> test accuracy</p><div class="track"><div style="width:'+100*m.correct/m.total+'%"></div></div>')+'<footer><span>'+m.correct+'/'+m.total+' correct</span><span>Macro F1 '+m.macro_f1.toFixed(3)+'</span></footer></article>'
+ }).join('')
+}
+function reset(){$('#count').textContent=field.value.length+' / 300';submit.disabled=!metrics||!field.value.trim();if(metrics){draw();statusLine.textContent='Benchmark · 32 test tickets'}}
+field.oninput=reset
+document.querySelectorAll('.chips button[type=button]').forEach((b,i)=>b.onclick=()=>{field.value=examples[i];reset()})
+reset()
+fetch('/metrics').then(r=>r.json()).then(m=>{metrics=m;reset()}).catch(()=>statusLine.textContent='Benchmark unavailable. Restart the updated server.')
+$('form').onsubmit=async e=>{
+ e.preventDefault();const text=field.value.trim();if(!text)return
+ const controls=document.querySelectorAll('button,textarea');controls.forEach(b=>b.disabled=true)
+ statusLine.textContent='Running locally… The first request also loads FLAN-T5.'
+ try{const response=await fetch('/compare',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})})
+ if(!response.ok)throw Error()
+ const data=await response.json();draw(data);statusLine.textContent='Shared inference '+data.shared_ms.toFixed(1)+' ms · Model setup '+data.load_ms.toFixed(1)+' ms'}
+ catch{draw();statusLine.textContent='Comparison failed. Check the server terminal. Showing benchmark results.'}
+ finally{controls.forEach(b=>b.disabled=false)}
+}
+</script></html>

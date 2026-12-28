@@ -1,0 +1,72 @@
+{
+  "cpu": {
+    "total": 180,
+    "accepted": 105,
+    "correct": 104,
+    "incorrect": 1,
+    "rule_review": 62,
+    "verifier_review": 13
+  },
+  "warm_calls": 117,
+  "median_ms": 1014.97,
+  "colab_legacy": {
+    "accepted": 66,
+    "correct": 66,
+    "incorrect": 0
+  },
+  "colab_current": {
+    "accepted": 115,
+    "correct": 115,
+    "incorrect": 0
+  },
+  "by_intent": {
+    "cancel_order": {
+      "total": 30,
+      "accepted": 20,
+      "correct": 20,
+      "incorrect": 0,
+      "rule_review": 10,
+      "verifier_review": 0
+    },
+    "track_order": {
+      "total": 30,
+      "accepted": 26,
+      "correct": 26,
+      "incorrect": 0,
+      "rule_review": 4,
+      "verifier_review": 0
+    },
+    "get_refund": {
+      "total": 30,
+      "accepted": 18,
+      "correct": 17,
+      "incorrect": 1,
+      "rule_review": 9,
+      "verifier_review": 3
+    },
+    "track_refund": {
+      "total": 30,
+      "accepted": 22,
+      "correct": 22,
+      "incorrect": 0,
+      "rule_review": 6,
+      "verifier_review": 2
+    },
+    "get_invoice": {
+      "total": 30,
+      "accepted": 13,
+      "correct": 13,
+      "incorrect": 0,
+      "rule_review": 11,
+      "verifier_review": 6
+    },
+    "recover_password": {
+      "total": 30,
+      "accepted": 6,
+      "correct": 6,
+      "incorrect": 0,
+      "rule_review": 22,
+      "verifier_review": 2
+    }
+  }
+}

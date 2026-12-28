@@ -1,0 +1,47 @@
+{
+  "load_seconds": 21.1487,
+  "rows": [
+    {
+      "text": "How do I get a copy of my invoice?",
+      "greedy": 4.7161,
+      "verify": 1.1352,
+      "greedy_ok": true,
+      "verify_ok": true
+    },
+    {
+      "text": "Where is my refund?",
+      "greedy": 5.4038,
+      "verify": 0.9464,
+      "greedy_ok": true,
+      "verify_ok": true
+    },
+    {
+      "text": "Where is my order?",
+      "greedy": 5.4088,
+      "verify": 0.9222,
+      "greedy_ok": true,
+      "verify_ok": true
+    },
+    {
+      "text": "I forgot my password",
+      "greedy": 6.2203,
+      "verify": 1.0063,
+      "greedy_ok": true,
+      "verify_ok": true
+    },
+    {
+      "text": "How can I request a refund?",
+      "greedy": 5.1202,
+      "verify": 1.2154,
+      "greedy_ok": true,
+      "verify_ok": true
+    },
+    {
+      "text": "I need to cancel my order",
+      "greedy": 5.4208,
+      "verify": 0.9834,
+      "greedy_ok": true,
+      "verify_ok": true
+    }
+  ]
+}

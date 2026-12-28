@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RouteLab · Banking77</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#162440;font:15px/1.5 system-ui,sans-serif}nav,main{width:min(1160px,93%);margin:auto}header{background:#14233f;color:white}nav,.row,footer{display:flex;align-items:center;gap:13px;flex-wrap:wrap}nav{min-height:66px}nav b{letter-spacing:-1px;font-size:22px}nav span{color:#bfcee8}a{margin-left:auto;color:white}h1{letter-spacing:-1.7px;font-size:clamp(30px,4vw,44px);margin:30px 0 2px}h2{font-size:20px;margin:0 0 10px}p,small{color:#52627c}p{margin:4px 0 20px}button,input,select{font:inherit;max-width:100%;border-radius:8px;padding:10px 14px;border:1px solid #d8dfeb;background:white;color:inherit}button{cursor:pointer}button:hover{background:#eef1fd}button:disabled{opacity:.65}input{flex:1;min-width:0;padding:15px}button.primary{background:#5040c8;color:white;padding:15px 24px;border:none}section,article{padding:20px;background:white;border:1px solid #dce1eb;border-radius:15px;min-width:0}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:14px 0}article{border-top:4px solid var(--tone)}.row{justify-content:space-between}#examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#examples button{font-size:13px;padding:5px 10px}#status{margin-top:19px}strong{font-size:30px;letter-spacing:-1px}footer{border-top:1px solid #e4e8f0;margin-top:18px;padding-top:13px;justify-content:space-between;font-size:13px;color:#51607b}.line{margin:11px 0 4px;font-size:13px;display:flex;justify-content:space-between;gap:10px;overflow-wrap:anywhere}.track{height:6px;border-radius:4px;background:#edf0f5;overflow:hidden}.track div{height:100%;background:var(--tone)}.metrics{margin:9px 0;font-size:14px}#details{margin:24px 0 40px}#detailgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}select{width:min(100%,370px)}@media(max-width:800px){#grid,#detailgrid{grid-template-columns:1fr}input,button.primary{width:100%;flex:auto}nav span{font-size:12px}}
+</style>
+<header><nav><b>↗ RouteLab</b><span>Banking77 / MiniLM</span><a href="/docs">API docs ↗</a></nav></header>
+<main><h1>Compare intent routing</h1><p>Run one synthetic banking request through three classifiers. Leave out personal and account details.</p>
+<section><form class="row"><input aria-label="Banking request" maxlength="500" required value="The ATM kept my card"><button class="primary">Compare models →</button></form>
+<div id="examples"><button>Card delivery</button><button>Cash withdrawal</button><button>Exchange rate</button><button>Change PIN</button></div></section>
+<div id="status" role="status">Loading test results…</div><section id="decision" hidden></section><div id="grid"></div>
+<small>Warm median and p95 use 50 single requests per model, excluding tokenization. Size measures serialized weights. Live scores use the training scale (×10) and are uncalibrated. The model always selects an intent and reads up to 40 tokens.</small>
+<section id="details"><div class="row"><h2>Confusion matrix by actual intent</h2><select aria-label="Actual intent"></select></div><div id="detailgrid"></div></section><section><h2>LoRA routing monitor</h2><p id="health"></p><small>Last 100 requests in this process. Distribution shift compares two consecutive groups of 50 predictions. Review is a recommendation only. The model cards show original, uncalibrated scores.</small></section></main>
+<script>
+async function monitor(){const m=await (await fetch('/monitor')).json(),c=m.calibration;$('#health').textContent=m.requests+' requests · '+(m.requests-(m.statuses.accepted||0))+' for review · Median '+(m.median_ms==null?'—':m.median_ms.toFixed(1)+' ms')+' · Prediction shift '+(m.prediction_tv==null?'waiting for 100 requests':m.prediction_tv.toFixed(2))+' · Evaluation ECE '+(100*c.ece_before).toFixed(2)+'% → '+(100*c.ece_after).toFixed(2)+'%'}
+const $=s=>document.querySelector(s),labels=['Frozen encoder','Rank-8 LoRA','Dynamic INT8'],tones=['#435b86','#6244d0','#008574'],q=$('input'),msg=$('#status'),sel=$('select')
+let data
+const pretty=s=>s.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase())
+function line(name,v,txt){return '<div class="line"><span>'+pretty(name)+'</span><b>'+txt+'</b></div><div class="track"><div style="width:'+100*v+'%"></div></div>'}
+function draw(results){
+ $('#grid').innerHTML=Object.entries(data.models).map(([key,r],i)=>{
+ const live=results?.[key]
+ return '<article style="--tone:'+tones[i]+'"><h2>'+labels[i]+'</h2>'+(live?'<small>Forward pass · '+live.ms+' ms</small>'+live.top.map(t=>line(t.label,t.score,(100*t.score).toFixed(1)+'%')).join(''):'<strong>'+(r.correct/30.8).toFixed(2)+'%</strong> accuracy')+'<div class="metrics">'+r.correct+' / 3,080 correct · F1 '+r.f1.toFixed(4)+'</div><footer><span>'+(r.bytes/1048576).toFixed(1)+' MiB</span><span>'+r.median.toFixed(1)+' ms median</span><span>'+r.p95.toFixed(1)+' ms p95</span></footer></article>'
+ }).join('')
+}
+function details(){
+ const j=+sel.value
+ $('#detailgrid').innerHTML=Object.values(data.models).map((r,i)=>{
+ const row=r.matrix[j],n=row.reduce((a,b)=>a+b),count=r.matrix.reduce((s,x)=>s+x[j],0)
+ return '<div style="--tone:'+tones[i]+'"><b>'+labels[i]+'</b><br><small>Recall '+(100*row[j]/n).toFixed(1)+'% · Precision '+(count?(100*row[j]/count).toFixed(1)+'%':'—')+'</small>'+row.map((v,k)=>({v,k})).filter(o=>o.v).sort((a,b)=>b.v-a.v).map(o=>line(data.labels[o.k],o.v/n,o.v+'/'+n)).join('')+'</div>'
+ }).join('')
+}
+function reset(){$('#decision').hidden=true;if(data){draw();msg.textContent='Official test split · 3,080 requests across 77 intents'}}
+sel.onchange=details;q.oninput=reset
+document.querySelectorAll('#examples button').forEach((b,i)=>b.onclick=()=>{q.value=['My card still has not arrived','The ATM kept my card','Why was the currency conversion rate so high?','How can I update my PIN?'][i];reset()})
+const lock=v=>document.querySelectorAll('input,button').forEach(b=>b.disabled=v)
+monitor();lock(true)
+fetch('/benchmark').then(r=>r.json()).then(d=>{data=d;d.labels.forEach((s,i)=>sel.add(new Option(pretty(s),i)));details();reset();lock(false)}).catch(()=>msg.textContent='Benchmark missing. Check benchmark.json and restart the server.')
+$('form').onsubmit=async e=>{
+ e.preventDefault();if(!q.value.trim())return;lock(true);draw();msg.textContent='Running on CPU… The first request also prepares the quantized model.'
+ try{const r=await fetch('/review-comparison',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:q.value})});if(!r.ok)throw Error();const result=await r.json();draw(result.models);const d=result.decision;const panel=$('#decision');panel.hidden=false;panel.textContent=(d.intent?'Route to '+pretty(d.intent):'Human review recommended · '+pretty(d.status))+' · LoRA temperature-scaled score '+(d.score*100).toFixed(1)+'% · Domain similarity '+d.similarity.toFixed(3);monitor();msg.textContent='Top five predicted intents · Model scores'}
+ catch{msg.textContent='Inference failed. Showing saved test results.'}finally{lock(false)}
+}
+</script></html>
+

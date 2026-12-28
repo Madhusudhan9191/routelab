@@ -1,0 +1,1442 @@
+[
+  {
+    "id": 0,
+    "expected": "get_invoice",
+    "output": "{\"mail_invoices\": \"Please find attached the invoices for {{Person Name}}, including details such as date, amount, and recipient address.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 1,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 2,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm ready to assist you in cancelling an order, please provide the order number.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 3,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm sorry, but I don't have the capability to perform external operations like cancelling orders directly from this interface. Please contact customer service or visit our website's support section if you need assistance with any of your purchases.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 4,
+    "expected": "get_invoice",
+    "output": "{\"intent\": \"Request invoice\", \"reply\": \"To access your invoice, please proceed through the following steps:\\n1. Open the billing section of the route lab.\\n2. Click on 'Download invoice' at the bottom right corner.\\n3. Your invoice will be displayed here.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 5,
+    "expected": "get_refund",
+    "output": "{\"reimbute_rebate\": \"Open Orders and choose Request rebate. Rebate amount will be deducted from your account balance.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 6,
+    "expected": "get_invoice",
+    "output": "{\"get_bill\": \"Please provide your billing information so we can proceed with retrieving your bill #37777.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 7,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm ready to assist you with canceling an order. Please provide me with the order number so I can proceed with the process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 8,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Please provide the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 9,
+    "expected": "get_invoice",
+    "output": "{\"get_bill\": \"Open Bills and choose download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 10,
+    "expected": "get_invoice",
+    "output": "Open Billing and choose Download invoice for the order.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 11,
+    "expected": "recover_password",
+    "output": "{\"retrieve_access_key\": \"Go to the settings section of your account management page. Look for an option related to access keys, such as 'Access Keys' or 'API Access'. Clicking on this option will provide you with the necessary information to retrieve your access key.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 12,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 13,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 14,
+    "expected": "get_invoice",
+    "output": "{\"download_bill\": \"Go to the billing section of the website or app, then select 'Download Invoice' to access your purchase details.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 15,
+    "expected": "recover_password",
+    "output": "{\"lost_pin\": \"Please provide your PIN so we can assist you further.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 16,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 17,
+    "expected": "get_invoice",
+    "output": "{\"download_bill\": \"Go to the website of {{Person Name}}'s business platform or official website, then click on 'Bills & Payments'. Select the bill you need to download, and follow the instructions provided by the site to complete the process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 18,
+    "expected": "get_refund",
+    "output": "Open Returns and choose Refund status to check your existing request.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 19,
+    "expected": "get_invoice",
+    "output": "{\"download_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 20,
+    "expected": "cancel_order",
+    "output": "{\"intent\":\"Cancel Order\", \"reply\":\"Please provide the order number for the cancellation request.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 21,
+    "expected": "track_order",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\", \"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 22,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 23,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Request Order\", \"reply\": \"I'm sorry, but I can't assist with that. Please let me know if you need any other help.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 24,
+    "expected": "track_order",
+    "output": "{\"intent\": \"Request assistance\", \"reply\": \"I'm here to assist you with locating the purchase {{Order Number}}, please provide me with the details so I can proceed further.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 25,
+    "expected": "recover_password",
+    "output": "{\"recovery_pin_code\": \"Please provide the PIN code you used to access your account.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 26,
+    "expected": "get_invoice",
+    "output": "{\"get_bill\": \"Go to the billing section of the website or app, locate your account details, and proceed to download your bill.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 27,
+    "expected": "track_refund",
+    "output": "{\"rebate_news\": \"We're tracking updates on rebates, but we don't have immediate access to real-time information. You can stay updated by checking our website or contacting us directly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 28,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 29,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm here to assist you with any issues related to orders, please provide me with the order number so I can proceed further.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 30,
+    "expected": "track_order",
+    "output": "{\"eta_check\": \"Please provide the order number so we can verify its ETA.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 31,
+    "expected": "track_order",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\", \"intent\": \"retrieve order details\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 32,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request reimbursement. Please provide details about the expense you wish to reimburse.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 33,
+    "expected": "track_refund",
+    "output": "{\"track_refund\": \"Open Returns and choose Refund status to check your existing request.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 34,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 35,
+    "expected": "track_order",
+    "output": "{\"status\":\"processing\",\"reply\":\"Please wait while I fetch the details of your order. Once I get it, I will provide you with the most accurate information possible.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 36,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 37,
+    "expected": "cancel_order",
+    "output": "{\"intent\":\"Cancel Order\", \"reply\":\"Please provide the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 38,
+    "expected": "track_order",
+    "output": "Track shipment to check the latest delivery update.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 39,
+    "expected": "track_refund",
+    "output": "Open Returns and choose Refund status to check your existing request.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 40,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"Sure, I can help you with that. Please provide me with the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 41,
+    "expected": "track_order",
+    "output": "{\"get_eta\": \"Get the estimated time of arrival (ETA) for the order by checking the shipping details or contacting the customer support team.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 42,
+    "expected": "track_order",
+    "output": "{\"current_order_status\": \"Tracking\", \"reply\": \"I'm ready to assist you with your order details. Please provide the order number if you need assistance with tracking or any other query.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 43,
+    "expected": "track_order",
+    "output": "{\"status\": \"Tracking\", \"reply\": \"Please keep an eye on your order {{Order Number}}. We will process it shortly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 44,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 45,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 46,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 47,
+    "expected": "get_invoice",
+    "output": "{\"download_invoice\": \"Navigate to the Invoice section of the website or app, then click on 'Download' to access the invoice file.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 48,
+    "expected": "track_order",
+    "output": "{\"status\": \"Tracking\", \"reply\": \"Please keep an eye on your order tracking updates. If you need assistance, feel free to reach out to our customer service team.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 49,
+    "expected": "get_invoice",
+    "output": "{\"download_invoice\": \"Download the invoice from the billing section of the website.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 50,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 51,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Returns and choose Refund status to check your existing request.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 52,
+    "expected": "track_order",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\", \"get_invoice\": \"Open Billing and choose Download invoice for the order.\", \"track_refund\": \"Open Returns and choose Refund status to check your existing request.\", \"get_order_status\": \"Open Orders and choose Get order status. This will provide you with the current status of your order, including the",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 53,
+    "expected": "track_order",
+    "output": "{\"status\": \"Processing\", \"reply\": \"Please wait while we process your order details. Once we receive it, we will provide you with an updated status.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 54,
+    "expected": "track_refund",
+    "output": "{\"track_order\": \"Open Orders and choose Track shipment to check the latest delivery update.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 55,
+    "expected": "get_refund",
+    "output": "Open Returns and choose Refund status to view your current refund details.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 56,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Request cancellation\", \"reply\": \"Please proceed through the following steps: Open Orders and choose Request cancellation. Cancellation is not guaranteed.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 57,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 58,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm sorry, but I don't have access to your order details or current status. Please contact customer service for assistance.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 59,
+    "expected": "recover_password",
+    "output": "{\"reset_password\": \"Go to Sign-in Page, click on 'Forgot Password', then follow the prompts to reset your password.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 60,
+    "expected": "get_invoice",
+    "output": "{\"download_bill\": \"Navigate to the billing section of the website or app associated with {{Person Name}}, then select 'Download Invoice' to access your bill details.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 61,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm sorry, but I don't have access to your account details or specific order information. Please contact customer service for assistance.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 62,
+    "expected": "track_refund",
+    "output": "{\"intent\": \"check\", \"reply\": \"I can help you check for recent changes or updates regarding rebates, but I don't have access to specific information at this time.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 63,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 64,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Go to the Order Management section, then select 'Cancel Order'. You will be prompted to confirm the action.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 65,
+    "expected": "recover_password",
+    "output": "{\"key_recovery\": \"Please provide the unique identifier or reference number associated with the key you are seeking.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 66,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 67,
+    "expected": "recover_password",
+    "output": "{\"get_password\": \"Retrieve your account's password from the system or use an alternative method if you are unable to access it directly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 68,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\", \"refund_amount\": \"{{Currency Symbol}}{{Refund Amount}}\"}}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 69,
+    "expected": "get_invoice",
+    "output": "{\"intent\":\"Request payment\",\"reply\":\"Please provide your billing address so we can send you the bill #85632.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 70,
+    "expected": "recover_password",
+    "output": "{\"reset_pin\": \"Go to the Account settings, then click on 'Security' or 'PIN security', enter the new PIN code, and confirm it by clicking the 'Save changes' button.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 71,
+    "expected": "track_order",
+    "output": "{\"locate_order\": \"Open Orders, click 'View' button under Order details, then select 'Track shipment' option to see the latest delivery update.\", \"track_order\": \"Open Orders, click 'Refund' tab in the menu bar, then select 'Request refund' to initiate the process.\", \"refund\": \"Open Returns, click 'Refund' tab in the menu bar,",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 72,
+    "expected": "recover_password",
+    "output": "{\"reset_account_key\": \"Please go to the settings menu, then select 'Account Access Key'. Once you find it, click on 'Reset Access Key' to proceed with the reset process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 73,
+    "expected": "get_invoice",
+    "output": "{\"intent\": \"Request invoice\", \"reply\": \"I'm here to assist you. Please provide details about the order or any issues you encountered so we can proceed with getting the invoice.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 74,
+    "expected": "cancel_order",
+    "output": "intent: cancel_order\nreply: I'm sorry, but I don't have access to your Order number or any other specific information to proceed with cancelling an order. Please provide me with the Order number so we can assist you further.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 75,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 76,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"Sure, I can help you with that. Please provide me with the order number so we can proceed with the process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 77,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 78,
+    "expected": "recover_password",
+    "output": "{\"reset_pwd\": \"Go to the sign-in page, enter the email address associated with your account, and follow the prompts to reset your password.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 79,
+    "expected": "track_order",
+    "output": "{\"eta_check\": \"Please provide the order number so we can check the ETA.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 80,
+    "expected": "get_invoice",
+    "output": "{\"get_bill_from_person\": \"Open Bills and choose Get bill details. Please provide the name of the person you want to get the bill from.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 81,
+    "expected": "track_order",
+    "output": "{\"intent\": \"Request assistance\", \"reply\": \"I can assist you in locating the purchase {{Order Number}}, but I need more details such as the item name, quantity, and any specific instructions or steps required to proceed. Please provide this information so we can proceed accordingly.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 82,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 83,
+    "expected": "recover_password",
+    "output": "{\"retrieve_pin_code\": \"Retrieve your PIN code from the system or by phone if available.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 84,
+    "expected": "track_order",
+    "output": "{\"status\": \"Tracking\", \"reply\": \"Please keep an eye on your order {{Order Number}}. We will process it shortly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 85,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 86,
+    "expected": "cancel_order",
+    "output": "{\"intent\":\"Cancel Order\",\"reply\":\"Please provide the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 87,
+    "expected": "track_refund",
+    "output": "{\"reimbursement_status\": \"Pending\", \"update_links\": [\"Open Returns and choose Refund status to check your existing request.\", Open Billing and choose Download invoice for the order.\"]}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 88,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 89,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 90,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 91,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Please proceed to cancel the order by selecting 'Request cancellation' from the menu. Once you've selected this option, we will proceed with the process of cancelling the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 92,
+    "expected": "get_invoice",
+    "output": "Open Billing and choose Download invoice for the order.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 93,
+    "expected": "track_order",
+    "output": "{\"cancel_order\": \"Cancel the order by following the steps provided in the policy.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 94,
+    "expected": "track_order",
+    "output": "{\"status\": \"Processing\", \"order\": \"{{Order Number}}\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 95,
+    "expected": "track_refund",
+    "output": "{\"current_rebate_status\": \"The current status of the rebate can be viewed in the 'Returns' section under the 'Refund' tab.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 96,
+    "expected": "recover_password",
+    "output": "{\"get_password\": \"Retrieve your user's password from the sign-in page.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 97,
+    "expected": "cancel_order",
+    "output": "Intent: Cancel Order\nReply: I'm ready to assist you with canceling the order {{Order Number}}, please provide me with the reason for the cancellation so we can proceed with it.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 98,
+    "expected": "track_order",
+    "output": "{\"track_order\": \"Open Orders and choose Track shipment to check the latest delivery update.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 99,
+    "expected": "track_order",
+    "output": "{\"status\": \"Tracking\", \"reply\": \"Please keep an eye on your order {{Order Number}}. We will process it shortly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 100,
+    "expected": "recover_password",
+    "output": "{\"retrieve_key\": \"user\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 101,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 102,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Please provide the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 103,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 104,
+    "expected": "track_order",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\", \"intent\": \"confirmation\", \"reply\": \"I will provide you with an estimated delivery time based on our current inventory.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 105,
+    "expected": "recover_password",
+    "output": "{\"retrieve_profile_key\": \"profile\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 106,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 107,
+    "expected": "recover_password",
+    "output": "{\"retrieve_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 108,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 109,
+    "expected": "track_refund",
+    "output": "{\"news_update\": \"We're tracking updates on compensation claims, please keep an eye out for any new developments.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 110,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 111,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Open Orders and choose Request cancellation. Cancellation is not guaranteed.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 112,
+    "expected": "cancel_order",
+    "output": "Intent: Cancel Order\nReply: Open Orders, choose Request cancellation, then select the Purchase you wish to cancel.\n\n{\"intent\": \"Cancel Order\", \"reply\": \"Open Orders, choose Request cancellation, then select the Purchase you wish to cancel.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 113,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 114,
+    "expected": "get_invoice",
+    "output": "{\"intent\": \"Request invoice\", \"reply\": \"Please provide details about the item you purchased, including the date of purchase, quantity, and any specific instructions or notes related to the product. This will help us prepare an accurate invoice for you.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 115,
+    "expected": "track_refund",
+    "output": "{\"intent\": \"Request information\", \"reply\": \"Please provide the current details of your refund, such as the date it was received, the amount refunded, and any additional instructions you need from us.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 116,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"Sure, I can help you with that. Please provide me with the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 117,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Cancel Order\", \"reply\": \"I'm sorry, but I can't assist with that. Please let me know if you need any other help.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 118,
+    "expected": "cancel_order",
+    "output": "intent: \"Request assistance in handling issues related to cancelling purchases.\"\nreply: \"I'm here to assist you with any problems or concerns you may have regarding your orders. Please let me know if there's anything specific that I can help with, and we'll proceed from there.\"",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 119,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 120,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Open Orders and choose Request cancellation. Cancellation is not guaranteed.\", \"intent\": \"confirmation\", \"reply\": \"Thank you for reaching out. We understand that we may need to adjust our inventory or pricing in response to market conditions. Please rest assured that we will continue to offer you products until further notice.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 121,
+    "expected": "cancel_order",
+    "output": "{\"intent\":\"Cancel Order\", \"reply\":\"Please provide the order number for the order you wish to cancel.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 122,
+    "expected": "cancel_order",
+    "output": "{\"intent\": \"Cancel Order\", \"reply\": \"I'm sorry, but I don't have access to modify orders or cancel them directly through this interface. If you need assistance with any other aspect of our service, feel free to reach out to customer support.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 123,
+    "expected": "get_invoice",
+    "output": "{\"get_bill_from_person\": \"Go to the billing section of the website or app, locate the order details, and click 'Download Invoice' to access the bill.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 124,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 125,
+    "expected": "track_refund",
+    "output": "{\"refund_request\": \"The customer has requested a payment of ${{Refund Amount}} dollars for their refund request.\"\n\n\"refund_status\": \"The refund has been successfully processed, but it's important to note that we are currently reviewing the transaction details to ensure accuracy.\"\n  {\"track_refund\": \"We will track the shipping updates and provide you with the most accurate information at this time.\",\n",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 126,
+    "expected": "get_invoice",
+    "output": "{\"call_bill_to_person\": \"Get invoices for {{Person Name}}.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 127,
+    "expected": "get_refund",
+    "output": "{\"receiving_rebates\": \"To receive rebates, open orders and choose 'Request rebate.' This process may require additional steps depending on the specific rebate program or offer.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 128,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 129,
+    "expected": "track_order",
+    "output": "{\"intent\": \"Request information about the order status\", \"reply\": \"Please provide the order number so I can assist you further.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 130,
+    "expected": "recover_password",
+    "output": "{\"retrieve_pin_code\": \"Retrieve the PIN code from the user's account settings or through an API call if available.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 131,
+    "expected": "track_order",
+    "output": "{\"view_eta\": \"View the estimated time to fulfill the order using the ETA feature available in the system.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 132,
+    "expected": "recover_password",
+    "output": "{\"intent\":\"Requesting assistance\", \"reply\":\"Please provide your current PIN, and I will assist you in restoring it.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 133,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 134,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 135,
+    "expected": "get_invoice",
+    "output": "Open Billing and choose Download invoice for the order.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 136,
+    "expected": "track_refund",
+    "output": "{\"reimbursement_status\": \"Checking reimbursement history...\", \"reply\": \"I'm here to assist you with your reimbursement requests. Please provide me with your order number or reference number so we can proceed further.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 137,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 138,
+    "expected": "get_refund",
+    "output": "{\"intent\": \"Request refund\", \"reply\": \"I'm here to help you process your refund request. Please provide me with your order number or any other relevant details so we can proceed with the refund process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 139,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 140,
+    "expected": "get_refund",
+    "output": "{\"revoke_order\": \"Please proceed with the process of requesting a rebate from our system,\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 141,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 142,
+    "expected": "get_refund",
+    "output": "{\"reimbute_money\": \"Open Orders and choose Request rebate. Rebate amount will be deducted from your account balance.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 143,
+    "expected": "get_refund",
+    "output": "{\"rebate_request\": \"Please provide details about the item you purchased, including the date it was bought, the price, and any discounts or rebates offered by the retailer.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 144,
+    "expected": "track_order",
+    "output": "{\"eta\": \"Please provide the order number for assistance.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 145,
+    "expected": "get_refund",
+    "output": "Open Orders and choose Request rebate. Rebalancing can be done in real-time, so you don't need to wait for it to be approved.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 146,
+    "expected": "track_order",
+    "output": "{\"order_status\": \"Tracking\", \"reply\": \"Please keep an eye on your order status. We will process it shortly.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 147,
+    "expected": "recover_password",
+    "output": "{\"reset_password\": \"To reset your password, follow these steps:\\n1. Go to the sign-in page.\\n2. Click on 'Forgot Password' or similar option.\\n3. Follow the prompts to reset your password.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 148,
+    "expected": "cancel_order",
+    "output": "{\"intent\":\"Cancel Order\", \"reply\":\"Please provide the order number so we can proceed with the cancellation process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 149,
+    "expected": "track_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 150,
+    "expected": "get_invoice",
+    "output": "{\"get_bill\": \"Get the invoice details for the order associated with Person Name.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 151,
+    "expected": "track_refund",
+    "output": "{\"track_refund\": \"Open Returns and choose Refund status to check your existing request.\", \"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 152,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 153,
+    "expected": "track_order",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\", \"intent\": \"Request information about the refund process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 154,
+    "expected": "track_order",
+    "output": "{\"status\": \"Processing\", \"reply\": \"Please wait while I fetch the details of the order you requested. Once I get it, I will provide you with the status.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 155,
+    "expected": "track_refund",
+    "output": "{\"track_order\": \"Open Orders and choose Track shipment to check the latest delivery update.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 156,
+    "expected": "get_refund",
+    "output": "{\"intent\": \"Request assistance in understanding how to demand a rebate from RouteLab.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 157,
+    "expected": "recover_password",
+    "output": "{\"retrieve_pin_code\": \"Retrieve the pin code from your account settings or through the app interface.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 158,
+    "expected": "track_refund",
+    "output": "{\"revert_refund\": \"Open Returns and choose Refund status to proceed with the refund process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 159,
+    "expected": "cancel_order",
+    "output": "{\"cancel_order\": \"Canceling an order requires confirmation from the seller or through official channels. Please provide your order number so we can proceed with the process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 160,
+    "expected": "track_refund",
+    "output": "{\"track_order\": \"Open Orders and choose Track shipment to check the latest delivery update.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 161,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 162,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 163,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 164,
+    "expected": "track_refund",
+    "output": "{\"reimbursement_request\": \"I will process your reimbursement request. Please provide the details so we can proceed next steps.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 165,
+    "expected": "get_refund",
+    "output": "{\"intent\": \"Request refund\", \"reply\": \"I'm here to help you process your refund request. Please provide me with all necessary information, including the order number or tracking number if available. We'll then proceed with the refund process.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 166,
+    "expected": "track_order",
+    "output": "{\"intent\": \"Request information\", \"reply\": \"I can assist you in checking the current status of your order {{Order Number}}. Please provide me with the order number so I can proceed further.\"}",
+    "valid_json_schema": true,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 167,
+    "expected": "get_invoice",
+    "output": "{\"download_invoice\": \"Go to the billing section of your account, then click on 'Download Invoice' under the 'Invoice' tab. This will provide you with the file you need.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 168,
+    "expected": "recover_password",
+    "output": "{\"pin_reset\": \"Please provide your PIN to proceed with the pin reset process.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 169,
+    "expected": "recover_password",
+    "output": "{\"lost_access_key\": \"Please provide the access key number associated with the lost access key.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 170,
+    "expected": "recover_password",
+    "output": "{\"pwd_recovery\": \"Use the provided link to reset your password, then follow the instructions to proceed.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 171,
+    "expected": "get_invoice",
+    "output": "{\"get_invoice\": \"Open Billing and choose Download invoice for the order.\", \"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}]",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 172,
+    "expected": "track_order",
+    "output": "{\"status\":\"Processing\",\"reply\":\"Please wait while we process your order details.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 173,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 174,
+    "expected": "recover_password",
+    "output": "{\"recover_password\": \"Use Forgot password on the sign-in page. Never share a verification code.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 175,
+    "expected": "get_refund",
+    "output": "{\"get_refund\": \"Open Orders and choose Request refund. The request needs review.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 176,
+    "expected": "track_order",
+    "output": "{\"status\": \"Processing\", \"reply\": \"Thank you for shopping with us! We will process your order shortly. Please keep an eye on your account for any updates.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 177,
+    "expected": "track_refund",
+    "output": "{\"intent\": \"Request information about rebate status from the system.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 178,
+    "expected": "cancel_order",
+    "output": "intent: cancel_order\nreply: Please provide the order number so we can proceed with the cancellation process.",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  },
+  {
+    "id": 179,
+    "expected": "get_refund",
+    "output": "{\"reimbursement_request\": \"Please provide details about the expense you wish to reimburse, including the amount and any applicable documentation or invoices.\"}",
+    "valid_json_schema": false,
+    "intent_correct": false,
+    "policy_exact": false
+  }
+]
