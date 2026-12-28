@@ -14,5 +14,5 @@ jobs:
       - run: docker build -t routelab .
       - run: |
           docker run -d --name desk -p 127.0.0.1:8771:8771 routelab
-          curl -fsS --retry 15 --retry-delay 2 --retry-connrefused http://127.0.0.1:8771/ -o /dev/null
+          curl -fsS --retry 15 --retry-delay 2 --retry-all-errors http://127.0.0.1:8771/ -o /dev/null
           curl -fsS -H "Content-Type: application/json" -d '{"text":"My card is late"}' http://127.0.0.1:8771/compare | python -c 'import json,sys; r=json.load(sys.stdin); assert len(r)==3 and all(len(m["top"])==5 for m in r.values())'
